@@ -10,7 +10,7 @@ const server = http.createServer((req, res) => {
 
     const response = {
         message: "Hello from Node.js!",
-        application: "AWS EC2 Live",
+        application: "AWS EC2 Live Demo",
         status: "Running successfully"
     };
 
